@@ -1,4 +1,4 @@
-slug: Prekzursil/llm-anthology
+slug: Prekzursil/agent-session-renderer
 version: 2
 stack: python-tooling
 mode:
@@ -54,7 +54,7 @@ coverage:
     type-proven unreachable. QZP collects and gates no coverage artifact here.
 required_contexts:
   always:
-  - tests (ubuntu-latest py3.9)
+  - tests (ubuntu-24.04 py3.9)
   - tests (ubuntu-latest py3.13)
   - tests (windows-latest py3.13)
   - tests (macos-latest py3.13)
@@ -68,7 +68,7 @@ required_contexts:
   - cockpit (windows-latest)
   pull_request_only: []
   target:
-  - tests (ubuntu-latest py3.9)
+  - tests (ubuntu-24.04 py3.9)
   - tests (ubuntu-latest py3.13)
   - tests (windows-latest py3.13)
   - tests (macos-latest py3.13)

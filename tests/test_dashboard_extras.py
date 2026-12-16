@@ -256,7 +256,7 @@ class ExtrasCliTests(unittest.TestCase):
                 "marker": "m",
                 "repos": [
                     {"slug": "Prekzursil/fractal-darkroom", "visibility": "public", "status": "ok", "prs": []},
-                    {"slug": "Prekzursil/llm-anthology", "visibility": "public", "status": "ok", "prs": []},
+                    {"slug": "Prekzursil/agent-session-renderer", "visibility": "public", "status": "ok", "prs": []},
                 ],
             }
             output = Path(tmp) / "site-data"
@@ -276,7 +276,7 @@ class ExtrasCliTests(unittest.TestCase):
             gaps = json.loads((output / "rollup-gaps.json").read_text(encoding="utf-8"))
             self.assertEqual(
                 [row["slug"] for row in gaps["repos"]],
-                ["Prekzursil/fractal-darkroom", "Prekzursil/llm-anthology"],
+                ["Prekzursil/fractal-darkroom", "Prekzursil/agent-session-renderer"],
             )
 
     def test_main_slug_filter_narrows_rows_and_no_token_degrades(self) -> None:
